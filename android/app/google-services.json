@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "580856662886",
+    "project_id": "pennywise-ebd21",
+    "storage_bucket": "pennywise-ebd21.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:580856662886:android:e839fc916acf171a5dd6a7",
+        "android_client_info": {
+          "package_name": "com.elhusayn.pennywise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuUSRgCMZkJkUnk4QIDtRtHRqSaGXhXLE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
